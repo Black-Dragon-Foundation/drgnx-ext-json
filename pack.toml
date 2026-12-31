@@ -1,0 +1,20 @@
+# json: a built-in language pack (docs/develop/packs.md)
+schema = 1
+summary = "JSON language support"
+
+[files]
+extensions = ["json", "jsonl", "ndjson", "jsonc", "geojson", "topojson", "webmanifest", "har", "code-workspace"]
+names = [".babelrc", ".swcrc", "composer.lock", "flake.lock", "deno.lock", "bun.lock", "Pipfile.lock"]
+
+[[grammars]]
+name = "json"
+repo = "https://github.com/tree-sitter/tree-sitter-json"
+commit = "4d770d31f732d50d3ec373865822fbe659e47c75"
+tree_sha256 = "4cd0afb88af6bc27cbee723ae55c2c22e0de32414e60f8305ae49aaffd39a598"
+src = "src"
+required = true
+
+[mode]
+ts = "json-ts-mode"
+builtin = true
+classic = "js-json-mode"
